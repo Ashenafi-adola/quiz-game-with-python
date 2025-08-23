@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Site</title>
+    <style>
+        body{
+            padding: 0px;
+            margin: 0px;
+        }
+        header{
+            top: 0px;
+            margin: 0px;
+            background-color: bisque;
+            padding: 20px;
+            width: 100%;
+            position: fixed;
+            text-align: center;
+        }
+        .question{
+            box-shadow: 1px 2px 3px ;
+            margin-top: 150px;
+            height: auto;
+            padding: 10px;
+            width: 94%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .question:hover{
+        scale: 1.001;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Quiz Site</h1>
+    </header>
+    <div class="question">
+        {% block content %}
+
+        {% endblock %}
+    </div>
+    {% block result %}
+
+    {% endblock %}
+
+    
+</body>
+</html>

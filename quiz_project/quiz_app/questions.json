@@ -1,0 +1,52 @@
+[
+    {
+        "Question":"What is output of the following code\nx = 5\ny = 2\nprint(x**y)\n ",
+        "Choices":["7","25","32","16"],
+        "Answer":"25"
+    },
+    {
+        "Question":"Which Key word is used to define a function in python?",
+        "Choices":["define","function","def","func"],
+        "Answer":"def"
+    },
+    {
+        "Question":"What does the len() function do in python?",
+        "Choices":["return the largest element in the list.","return the length of the object(like: string , list etc...)","return the squer root of a number.","return the sum of the elements of a list."],
+        "Answer":"return the length of the object(like: string , list etc...)"
+    },
+    {
+        "Question":"What will be the output of the following python code \nfor i in range(1,5):\n   if i == 3:\n        continue\n    print(i)\n ",
+        "Choices":["1 2 3 4","1 2 4","1 2","4"],
+        "Answer":"1 2 4"
+    },
+    {
+        "Question":"Which of the following datatype is mutable in python?",
+        "Choices":["int","float","tuple","list"],
+        "Answer":"list"
+    },
+    {
+        "Question":"Which of the following is the correct extension for python file",
+        "Choices":[".python",".py",".pl",".p"],
+        "Answer":".py"
+    },
+    {
+        "Question":"What will be the output of the following python expression\nprint(10//3)",
+        "Choices":["3","3.33","3.5","4"],
+        "Answer":"3"
+    },
+    {
+        "Question":"What is the index of 5 in this list\nList = [2,6,3,5,4,8,7]",
+        "Choices":["0","4","3","5"],
+        "Answer":"3"
+    },
+    {
+        "Question":"Which of the following is not a key word in python",
+        "Choices":["pass","and","for","you"],
+        "Answer":"you"
+    },
+    {
+    "Question": "What is the capital of France?",
+    "Choices": ["Paris", "Berlin", "Rome", "Madrid"],
+    "Answer": "Paris"
+    }
+]

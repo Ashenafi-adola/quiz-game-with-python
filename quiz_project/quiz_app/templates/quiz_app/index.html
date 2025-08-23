@@ -1,0 +1,55 @@
+{% extends "quiz_app/base.html" %}
+{% block content %}
+<style>
+    label{
+        display: block;
+        margin: 4px;
+        font-size: 22px;
+        padding: 10px;
+    }
+    label:hover{
+        scale: 1.01;
+        background-color: rgb(136, 255, 117);
+        transition: 0.5s;
+    }
+    h2{
+        text-align: center;
+        background-color: aqua;
+        padding: 10px;
+        margin: 0px;
+    }
+    input{
+        cursor: pointer;
+    }
+    button{
+        font-weight: bold;
+        font-size: 24px;
+        background-color: #29d4ff;
+        border: solid rgb(172, 172, 172) 2px;
+        color: rgb(255, 61, 61);
+        border-radius: 2px;
+    }
+    button:hover{
+        box-shadow: 1px 2px 3px;
+        opacity: 0.8;
+    }
+    p{
+        font-weight: bold;
+        font-size: 21px;
+    }
+    a{
+        margin-top: 40px;
+    }
+</style>
+    <h2>Question</h2>
+    <form method="get" action="{% url 'index' pk %}">
+
+        <p>{{question}}</p>
+        
+        <label for="A"><input type="radio" name="choice" value="A">A/ {{A}}</label>        
+        <label for="B"><input type="radio" name="choice" value="B">B/ {{B}}</label>        
+        <label for="C"><input type="radio" name="choice" value="C">C/ {{C}}</label> 
+        <label for="D"><input type="radio" name="choice" value="D">D/ {{D}}</label>
+        <a href=""><button type="submit" name="Submit"  id="sub"  value="Submit">Submit</button></a>
+    </form>
+{% endblock %}
